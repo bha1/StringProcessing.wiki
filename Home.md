@@ -8,6 +8,6 @@ I offered him to write some code which would extract data and put it in .csv fil
 
 First version of Elucidate was completed and delivered on christmas eve of 2015. But it had flaws so it led to envision of second version. Faster, Better and Bug-free.
 
-Older code is still in old_master branch. Just to keepus from repeating our mistakes.
+Older code is still in old_master branch. Just to keep us from repeating our mistakes.
 
 
